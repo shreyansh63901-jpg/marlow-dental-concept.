@@ -1,0 +1,14 @@
+{
+  "name": "marlow-dental-concept",
+  "version": "2.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Marlow Dental, Toronto — Boutique dental clinic concept with interactive shade planner, insurance estimator, before/after showcase, and serverless consultation API.",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "check": "node scripts/verify-api.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
